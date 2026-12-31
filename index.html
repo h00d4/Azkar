@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أذكار يومية | Azkar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">أذكار<span>.</span></div>
+        <p>رفيق يومك إلى الطمأنينة</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <p id="today-date"></p>
+            <h1>ابدأ يومك بذكر الله</h1>
+            <p>ألا بذكر الله تطمئن القلوب</p>
+        </section>
+
+        <section class="daily-card">
+            <span class="section-label">ذكر اليوم</span>
+            <h2 id="daily-zekr">سبحان الله وبحمده</h2>
+            <p>رددها واجعل لسانك عامرًا بذكر الله</p>
+            <button id="copy-daily">نسخ الذكر</button>
+        </section>
+
+        <section class="categories">
+            <h2>الأذكار اليومية</h2>
+            <div class="category-grid">
+                <button class="category-btn" onclick="showAzkar('morning')">
+                    ☀️
+                    <span>أذكار الصباح</span>
+                </button>
+                <button class="category-btn" onclick="showAzkar('evening')">
+                    🌙
+                    <span>أذكار المساء</span>
+                </button>
+                <button class="category-btn" onclick="showAzkar('sleep')">
+                    ✨
+                    <span>أذكار النوم</span>
+                </button>
+                <button class="category-btn" onclick="showAzkar('general')">
+                    📿
+                    <span>أذكار متنوعة</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="azkar-section" class="azkar-section">
+            <h2 id="azkar-title">اختر قسم الأذكار</h2>
+            <div id="azkar-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>اللهم اجعل هذا العمل صدقة جارية</p>
+        <span>Azkar © 2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

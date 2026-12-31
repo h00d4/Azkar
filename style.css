@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #f7f8f5;
+    color: #263b30;
+    line-height: 1.8;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e8ebe5;
+    background: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #315c43;
+}
+
+.logo span {
+    color: #c4a46a;
+}
+
+header p {
+    color: #879187;
+    font-size: 14px;
+}
+
+main {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    margin: 8px 0;
+    color: #315c43;
+}
+
+.welcome p {
+    color: #89948b;
+}
+
+#today-date {
+    font-size: 14px;
+}
+
+.daily-card {
+    background: #315c43;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 18px;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: #d9c59c;
+    font-size: 14px;
+}
+
+.daily-card h2 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.daily-card p {
+    color: #d3ded5;
+    font-size: 14px;
+}
+
+.daily-card button {
+    margin-top: 22px;
+    padding: 10px 28px;
+    background: #e3d2ad;
+    color: #315c43;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.categories h2,
+.azkar-section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.category-btn {
+    background: white;
+    border: 1px solid #e8ebe5;
+    border-radius: 13px;
+    padding: 23px 12px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.2s;
+    color: #315c43;
+}
+
+.category-btn span {
+    display: block;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.category-btn:hover {
+    border-color: #315c43;
+    transform: translateY(-3px);
+}
+
+.azkar-section {
+    margin-top: 45px;
+}
+
+#azkar-list {
+    display: grid;
+    gap: 15px;
+}
+
+.azkar-item {
+    background: white;
+    border: 1px solid #e8ebe5;
+    padding: 22px;
+    border-radius: 13px;
+}
+
+.azkar-item p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.azkar-item button {
+    background: #315c43;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #89948b;
+    font-size: 13px;
+}
+
+footer span {
+    display: block;
+    margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    header p {
+        font-size: 11px;
+    }
+
+    .welcome h1 {
+        font-size: 25px;
+    }
+
+    .daily-card h2 {
+        font-size: 23px;
+    }
+
+    main {
+        margin-top: 30px;
+    }
+}
